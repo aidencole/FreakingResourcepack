@@ -2,8 +2,8 @@
 	"format_version": "26.3",
 	"credit": "Made with Blockbench",
 	"textures": {
-		"0": "block/texture",
-		"particle": "block/texture"
+		"0": "item/ron_wand.png",
+		"particle": "item/ron_wand.png"
 	},
 	"elements": [
 		{
